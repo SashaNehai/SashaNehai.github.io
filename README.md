@@ -1,4 +1,3 @@
-# SashaNehai.github.io
 # Privacy Policy
 
 **LookBuilder**
