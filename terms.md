@@ -1,24 +1,26 @@
+---
+title: Terms of Use
+---
+
 # Terms of Use
 
 **LookBuilder**
 
-**Effective Date:** [TO BE COMPLETED]
-
-**Last Updated:** [TO BE COMPLETED]
-
+**Effective Date:** [TO BE COMPLETED]  
+**Last Updated:** [TO BE COMPLETED]  
 **Version:** 1.0
 
 ## 1. Introduction
 
 Welcome to LookBuilder (the “App”).
 
-These Terms of Use and End User License Agreement (“Terms”) constitute a legally binding agreement between you (“User”, “you” or “your”) and Aliaksandr Niakhai (“Developer”, “we”, “us” or “our”) governing your access to and use of LookBuilder and its associated features, content and services (collectively, the “Services”).
+These Terms of Use (“Terms”) constitute a legally binding agreement between you (“User”, “you” or “your”) and Aliaksandr Niakhai (“Developer”, “we”, “us” or “our”) governing your access to and use of LookBuilder and its associated features, content and services (collectively, the “Services”).
 
 Developer information:
 
-- Legal name: Aliaksandr Niakhai
-- Location: Minsk, Belarus
-- Contact email: alexandernehai.dev@gmail.com
+- **Legal name:** Aliaksandr Niakhai
+- **Location:** Minsk, Belarus
+- **Contact email:** alexandernehai.dev@gmail.com
 
 Please read these Terms carefully before using the App.
 
@@ -30,7 +32,7 @@ If you do not agree to these Terms, you must not use the App or its Services.
 
 Your personal information is handled in accordance with our Privacy Policy, available at:
 
-[PRIVACY POLICY URL]
+[Privacy Policy](https://sashanehai.github.io/)
 
 Acceptance of these Terms does not constitute consent to optional processing of personal information for purposes that require separate consent.
 
@@ -158,7 +160,7 @@ Deleting the App, signing out or deleting your LookBuilder account does not auto
 
 Refund requests for App Store purchases may be submitted through Apple at:
 
-https://reportaproblem.apple.com/
+[https://reportaproblem.apple.com/](https://reportaproblem.apple.com/)
 
 Refund eligibility is determined in accordance with applicable Apple policies and mandatory consumer protection laws.
 
@@ -168,9 +170,7 @@ Nothing in these Terms limits any statutory right to a refund, cancellation, wit
 
 After a Premium subscription expires, access to Premium functionality may be restricted.
 
-The following rules apply to previously added clothing items, saved outfits and other User Content:
-
-Access to and export of previously created content available.
+Previously added clothing items, saved outfits and other User Content remain available for access and export.
 
 ### 7.8. Restore Purchases
 
@@ -473,8 +473,6 @@ Where the App fails to meet applicable legal requirements, you retain all remedi
 
 ## 20. Limitation of Liability
 
-## 21. Limitation of Liability
-
 **TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER, ITS AFFILIATES, LICENSORS, OR SERVICE PROVIDERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA, BUSINESS OPPORTUNITIES, OR GOODWILL, ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR YOUR USE OF, OR INABILITY TO USE, THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.**
 
 To the extent permitted by applicable law, we shall not be liable for losses or damages resulting from:
@@ -497,7 +495,7 @@ You are responsible for evaluating the suitability of AI-generated content and m
 
 These limitations apply regardless of the legal basis of the claim, whether arising in contract, tort, negligence, strict liability, or otherwise, to the extent permitted by applicable law.
 
-### Exceptions and Mandatory Consumer Rights
+### 20.1. Exceptions and Mandatory Consumer Rights
 
 Certain jurisdictions do not permit the exclusion or limitation of particular types of liability or damages. Accordingly, some of the limitations described in this section may not apply to you.
 
@@ -512,12 +510,11 @@ Nothing in these Terms shall exclude or limit:
 
 Where any limitation contained in this section is prohibited or unenforceable, it shall not apply to the extent of such prohibition or unenforceability.
 
-
 ## 21. Apple App Store License Agreement
 
 Your license to use LookBuilder on Apple devices is governed by Apple's Standard End User License Agreement (EULA), available at:
 
-https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+[Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
 These Terms supplement Apple's Standard EULA by establishing additional conditions governing your access to and use of LookBuilder and its related services.
 
@@ -601,7 +598,7 @@ Changes will not retroactively remove rights you have already acquired unless pe
 
 ## 24. Governing Law and Dispute Resolution
 
-These Terms are governed by the laws of: Belarus
+These Terms are governed by the laws of Belarus.
 
 This choice of law does not deprive consumers of mandatory protections available under the laws of their country of habitual residence.
 
@@ -629,10 +626,8 @@ These Terms do not supersede mandatory legal protections or applicable Apple pay
 
 If you have questions, complaints, technical issues or legal concerns regarding LookBuilder or these Terms, please contact us.
 
-**Developer:** Aliaksandr Niakhai
-
-**Location:** Minsk, Belarus
-
+**Developer:** Aliaksandr Niakhai  
+**Location:** Minsk, Belarus  
 **Support email:** alexandernehai.dev@gmail.com
 
 We aim to respond to ordinary support inquiries within 90 calendar days.
@@ -642,4 +637,3 @@ This response period does not apply where applicable law requires a shorter resp
 ---
 
 © 2027 Aliaksandr Niakhai. All rights reserved.
-
